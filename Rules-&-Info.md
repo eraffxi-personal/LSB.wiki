@@ -13,20 +13,20 @@ Installation: Retail client
 Our website https://tabularasaxi.com/
 Create an account, search our database of information, use the unstuck feature, and manage your Auction House listings.
 
-_ 
-Server Rules
+
+**Server Rules**
 
 
 The Staff & Moderation team reserves the right to enforce the rules & punishment as they see fit at their own discretion. With this knowledge, please do your best to abide by the rules located below 
 
-Key Server Rules
+**Key Server Rules**
 -No harassment or hate speech.
 -No cheating / automation.
 -No holding of NMs.
 -Absolutely no RMT involvement.
 -No actions or activities that could harm the server, staff, or players
 
-No Cheating
+**No Cheating**
 
 People like to play the dumb card or push the grayline. Cheating is cheating, even if it does not directly harm others.
 
@@ -34,19 +34,20 @@ Some common examples include:
 -tools to automate in-game actions
 -speed adjustment or POS hacks
 -tools that automate crafting
-No holding of NMs
+
+**No holding of NMs**
 
 No one is permitted to hold monsters longer than a reasonable amount of time (10 minutes). You may not drag it far from its spawn point, either. Keep it within 2-3 squares of its spawn location on the map.
 If the mob turns yellow, and someone else claims it. Adjust your strategy or prepare better in advance next time. 
 
-No RMT
+**No RMT**
 
 No real-life currency is to be traded for any in-game currency, accounts, activity, or items Period.
 
-Harassment, Doxxing, Stalking
+**Harassment, Doxxing, Stalking**
 
 If an activity in or outside the game will negatively affect TR, including its staff, server, or players. This Infraction can include termination of accounts or banning of your IP. so please be respectful.
-_ 
+ 
 Please keep discussion civil and content at a PG rating. We want our Discord to be a welcoming place for all players to receive information and communicate with staff and each other!
 
 The server and Tabula Rasa global linkshell are made up of players of all ages from around the world. It is important to understand that others are having to interpret your intentions only through text. English may or may not be their first language, and common local slang may not be understood.
@@ -64,8 +65,8 @@ The global linkshell and public chat channels like Say are not the place for any
 Individuals that the staff infers are just seeking to cause trouble in general are liable to be jailed pending review and further possible action.
 
 Players are permitted to create linkshells and set their own rules, provided they do not violate our No Harassment or Hate Speech rule.
-_ 
-In Conclusion
+ 
+**In Conclusion**
 
 
 By playing on this server and using Tabula Rasa's services, you are agreeing to abide by the above
