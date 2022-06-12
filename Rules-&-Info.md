@@ -8,7 +8,7 @@ Ignorance of the rules & guidelines of TR Server, Discord, Website, and all affi
 
 Server Rules & Some useful items for new players to look at are below
 
-Installation: TBD
+Installation: Retail client
 
 Our website https://tabularasaxi.com/
 Create an account, search our database of information, use the unstuck feature, and manage your Auction House listings.
